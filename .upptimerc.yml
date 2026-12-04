@@ -48,6 +48,12 @@ sites:
     url: https://archives.sochara.org
   - name: SOCHARA LMS
     url: https://lms.sophea-sochara.org
+  - name: FSCI wiki
+    url: https://wiki.fsci.in
+  - name: FSCI peertube
+    url: https://videos.fsci.in
+  - name: FSCI loomio
+    url: https://codema.in
 
 assignees:
   - asdofindia
